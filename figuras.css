@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dominos</title>
+<style>
+  body {
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    height: 100vh;
+  }
+
+  .domino {
+    width: 90px;
+    height: 180px;
+    background: #f8f8f8;
+    border-radius: 12px;
+    border: 2px solid #ccc;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  }
+
+  .divider {
+    height: 2px;
+    width: 100%;
+    background: black;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+  }
+
+  .half {
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+  }
+
+  .dot {
+    width: 18px;
+    height: 18px;
+    background: black;
+    border-radius: 50%;
+    margin: 6px;
+  }
+
+  
+  .top { align-items: flex-start; }
+  .center { justify-content: center; align-items: center; }
+  .bottom { align-items: flex-end; }
+</style>
+</head>
+<body>
+  
+  <div class="domino">
+    <div class="half">
+      <div class="dot"></div><div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+    <div class="divider"></div>
+    <div class="half">
+      <div class="dot"></div>
+    </div>
+  </div>
+
+  
+  <div class="domino">
+    <div class="half"style="display: grid; grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(2, 1fr); place-items: center;">
+      <div class="dot"></div><div class="dot"></div>
+      <div class="dot"></div><div class="dot"></div>
+    </div>
+    <div class="divider"></div>
+    <div class="half" style="justify-content: space-between; align-items: flex-end;">
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+
+  <div class="domino">
+    <div class="half" style="display: grid; grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(2, 1fr); place-items: center;">
+      <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+      <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+    </div>
+    <div class="divider"></div>
+    <div class="half" style="display: grid; grid-template-columns: repeat(3, 1fr); place-items: center;">
+      <div class="dot"></div><div></div><div></div>
+      <div></div><div class="dot"></div><div></div>
+      <div></div><div></div><div class="dot"></div>
+    </div>
+  </div>
+
+  
+  <div class="domino">
+    <div class="half" style="display: grid; grid-template-columns: repeat(3, 1fr); place-items: center;">
+      <div class="dot"></div><div></div><div></div>
+      <div></div><div class="dot"></div><div></div>
+      <div></div><div></div><div class="dot"></div>
+    </div>
+    <div class="divider"></div>
+    <div class="half" style="display: grid; grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(2, 1fr); place-items: center;">
+      <div class="dot"></div><div class="dot"></div>
+      <div class="dot"></div><div class="dot"></div>
+    </div>
+  </div>
+
+</body>
+</html>
